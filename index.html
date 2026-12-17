@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Custom wood indoor basketball backboards by Scott Rindahl, hand-delivered in Minnesota.">
+  <title>Custom Wood Indoor Backboards | Minnesota</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #24221f;
+      background: #f7f3eb;
+      scroll-behavior: smooth;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 3px solid #d87b32;
+      outline-offset: 4px;
+    }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
+
+    header {
+      background: #22231f;
+      color: #fffaf0;
+    }
+    .nav {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand {
+      font-size: .85rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+      line-height: 1.4;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+    .nav-link {
+      color: #f6c08e;
+      font-size: .9rem;
+      font-weight: bold;
+      white-space: nowrap;
+    }
+
+    .hero {
+      background: #22231f;
+      color: #fffaf0;
+      overflow: hidden;
+    }
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+      padding: 64px 0 90px;
+    }
+    .eyebrow {
+      margin: 0 0 20px;
+      color: #f4ae6e;
+      font-size: .76rem;
+      font-weight: 800;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    h1, h2, p { margin-top: 0; }
+    h1 {
+      max-width: 650px;
+      margin-bottom: 24px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(3.2rem, 6vw, 5.7rem);
+      font-weight: normal;
+      letter-spacing: -.05em;
+      line-height: 1;
+    }
+    h1 em { color: #efac71; font-weight: normal; }
+    .intro {
+      max-width: 470px;
+      color: #e2ddd3;
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .button {
+      display: inline-flex;
+      min-height: 50px;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 20px;
+      border: 1px solid #eda56a;
+      border-radius: 3px;
+      color: #fffaf0;
+      font-size: .9rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .button-primary { background: #eda56a; color: #22231f; }
+    .button:hover { filter: brightness(1.1); }
+    .featured-photo {
+      padding: 10px;
+      background: #33342d;
+      border: 1px solid #5b584a;
+    }
+    .featured-photo img { display: block; width: 100%; height: auto; }
+    .photo-caption {
+      margin: 12px 4px 3px;
+      color: #d3c7b5;
+      font-size: .72rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .gallery { padding: 80px 0 0; }
+    .gallery .eyebrow { color: #a74b1e; }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .gallery figure { margin: 0; }
+    .gallery img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: contain;
+      background: #e8dfd1;
+    }
+    .gallery figcaption { padding: 12px 0; font-weight: bold; }
+
+    .sizes { padding: 72px 0 0; }
+    .sizes .eyebrow { color: #a74b1e; }
+    .size-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .size-card { padding: 24px; border: 1px solid #cfc5b5; background: #fffaf2; }
+    .size-card h3 { margin: 0 0 8px; font-size: 1.2rem; }
+    .size-card p { margin: 0; color: #8d3c19; font-size: 1.7rem; font-weight: bold; }
+
+    .order { padding: 80px 0 0; }
+    .order .eyebrow { color: #a74b1e; }
+    .order-intro { max-width: 650px; line-height: 1.7; }
+    .order-form { max-width: 800px; padding: 32px; border: 1px solid #cfc5b5; background: #fffaf2; }
+    .form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .field { display: flex; flex-direction: column; gap: 7px; }
+    .field-wide { grid-column: 1 / -1; }
+    .field label { font-weight: bold; }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      min-width: 0;
+      padding: 12px;
+      border: 1px solid #8a8174;
+      border-radius: 3px;
+      background: #fff;
+      color: #24221f;
+      font: inherit;
+    }
+    .field textarea { resize: vertical; }
+    .field small, .form-note { color: #575249; line-height: 1.5; }
+    .form-note { margin: 20px 0; font-size: .9rem; }
+    .order-form button { border-color: #22231f; background: #22231f; color: #fffaf0; cursor: pointer; font: inherit; font-weight: bold; }
+
+    .details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      padding: 88px 0;
+    }
+    .details .eyebrow { color: #a74b1e; }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.2rem, 4vw, 3.5rem);
+      font-weight: normal;
+      letter-spacing: -.04em;
+      line-height: 1.1;
+    }
+    .details p { max-width: 480px; line-height: 1.75; }
+    .contact-card { padding: 32px; border: 1px solid #cfc5b5; background: #fffaf2; }
+    .contact-card h3 { margin: 0 0 6px; font-size: 1.25rem; }
+    .contact-card .role { margin-bottom: 24px; color: #625e56; }
+    .contact-card a:not(.button) { color: #8d3c19; overflow-wrap: anywhere; }
+    .contact-card .button { border-color: #22231f; color: #22231f; }
+    .contact-card p:last-of-type { margin-bottom: 24px; }
+
+    footer { padding: 24px 0; background: #e8dfd1; color: #575249; font-size: .85rem; }
+
+    @media (max-width: 700px) {
+      .wrap { width: min(100% - 36px, 1120px); }
+      .nav { min-height: 76px; }
+      .hero-inner, .details { grid-template-columns: 1fr; gap: 32px; }
+      .hero-inner { padding: 48px 0 56px; }
+      .details { padding: 56px 0; }
+      .featured-photo { max-width: 500px; }
+      .gallery { padding-top: 56px; }
+      .gallery-grid { grid-template-columns: 1fr; }
+      .sizes { padding-top: 56px; }
+      .size-grid { grid-template-columns: 1fr; }
+      .order { padding-top: 56px; }
+      .order-form { padding: 24px; }
+      .form-grid { grid-template-columns: 1fr; }
+      .contact-card { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="#top">Custom Wood<br>Indoor Backboards</a>
+      <a class="nav-link" href="#contact">Get in touch &rarr;</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div>
+          <p class="eyebrow">Made in Minnesota &middot; Hand-delivered</p>
+          <h1>Bring the game <em>indoors.</em></h1>
+          <p class="intro">Custom wood indoor basketball backboards made by Scott Rindahl and hand-delivered in Minnesota.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#order">Request a backboard</a>
+            <a class="button" href="tel:+16514021684">Call Scott</a>
+            <a class="button" href="sms:+16514021684">Text Scott</a>
+            <a class="button" href="#gallery">See more backboards</a>
+          </div>
+        </div>
+
+        <div class="featured-photo">
+          <img src="photos/irish-web.jpg" alt="Rosemount Irish wood backboard with a red basketball hoop" width="1433" height="1070">
+          <p class="photo-caption">Featured backboard &middot; Rosemount Irish</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap gallery" id="gallery">
+      <p class="eyebrow">Made by Scott</p>
+      <h2>A few past backboards.</h2>
+      <div class="gallery-grid">
+        <figure>
+          <img src="photos/rebels-web.jpg" alt="Wood backboard with a United Rebels design" loading="lazy">
+          <figcaption>United Rebels</figcaption>
+        </figure>
+        <figure>
+          <img src="photos/mn_timberwolves-web.jpg" alt="Wood backboard with a Minnesota Timberwolves design and red hoop" loading="lazy">
+          <figcaption>Minnesota Timberwolves</figcaption>
+        </figure>
+        <figure>
+          <img src="photos/wolf-web.jpg" alt="Wood backboard with a wolf design and red hoop" loading="lazy">
+          <figcaption>Wolf design</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap sizes" aria-labelledby="sizes-heading">
+      <p class="eyebrow">Sizes and pricing</p>
+      <h2 id="sizes-heading">Pick your backboard.</h2>
+      <div class="size-grid">
+        <div class="size-card">
+          <h3>1.5 &times; 20 &times; 32 inches</h3>
+          <p>$199</p>
+        </div>
+        <div class="size-card">
+          <h3>1.5 &times; 24 &times; 38.5 inches</h3>
+          <p>$219</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap order" id="order" aria-labelledby="order-heading">
+      <p class="eyebrow">Make it yours</p>
+      <h2 id="order-heading">Request a backboard.</h2>
+      <p class="order-intro">Tell Scott what you have in mind. He'll contact you to discuss your request. No payment is collected here.</p>
+      <form class="order-form" action="https://formsubmit.co/sdrindahl@gmail.com" method="post" enctype="multipart/form-data">
+        <input type="hidden" name="_subject" value="New backboard request">
+        <div class="form-grid">
+          <div class="field">
+            <label for="customer-name">Name</label>
+            <input id="customer-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="customer-phone">Phone number</label>
+            <input id="customer-phone" name="phone" type="tel" autocomplete="tel" required>
+          </div>
+          <div class="field">
+            <label for="customer-email">Email (optional)</label>
+            <input id="customer-email" name="email" type="email" autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="contact-method">How should Scott contact you?</label>
+            <select id="contact-method" name="preferred_contact" required>
+              <option value="">Choose one</option>
+              <option value="Call">Call</option>
+              <option value="Text">Text</option>
+              <option value="Call or text">Call or text</option>
+            </select>
+          </div>
+          <div class="field field-wide">
+            <label for="backboard-size">Backboard size</label>
+            <select id="backboard-size" name="backboard_size" required>
+              <option value="">Choose a size</option>
+              <option value="1.5 x 20 x 32 inches - $199">1.5 &times; 20 &times; 32 inches &mdash; $199</option>
+              <option value="1.5 x 24 x 38.5 inches - $219">1.5 &times; 24 &times; 38.5 inches &mdash; $219</option>
+              <option value="Not sure">Not sure yet</option>
+            </select>
+          </div>
+          <div class="field field-wide">
+            <label for="design-details">What would you like on your backboard?</label>
+            <textarea id="design-details" name="design_details" rows="5" required></textarea>
+            <small>Tell Scott about your ideas, such as a name, colors, or design.</small>
+          </div>
+          <div class="field field-wide">
+            <label for="design-photo">Reference photo (optional)</label>
+            <input id="design-photo" name="attachment" type="file" accept="image/*" aria-describedby="photo-help">
+            <small id="photo-help">Choose one image up to 10 MB.</small>
+          </div>
+        </div>
+        <p class="form-note">Your request and photo are sent through FormSubmit and emailed to Scott. Please don't include sensitive information.</p>
+        <button class="button" type="submit">Send request</button>
+      </form>
+    </section>
+
+    <section class="wrap details" id="contact">
+      <div>
+        <p class="eyebrow">Let's talk backboards</p>
+        <h2>Have a spot for one?</h2>
+        <p>Get in touch with Scott to talk about a custom indoor backboard. Backboards are currently hand-delivered in Minnesota.</p>
+      </div>
+      <div class="contact-card">
+        <h3>Scott Rindahl</h3>
+        <p class="role">Custom Wood Indoor Backboards</p>
+        <p>
+          <strong>Phone</strong><br>
+          <a href="tel:+16514021684">Call 651-402-1684</a><br>
+          <a href="sms:+16514021684">Text 651-402-1684</a>
+        </p>
+        <p>
+          <strong>Email</strong><br>
+          <a href="mailto:sdrindahl@gmail.com?subject=Indoor%20Backboard%20Inquiry">sdrindahl@gmail.com</a>
+        </p>
+        <a class="button" href="scott-rindahl.vcf" download>Save contact</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Custom Wood Indoor Backboards &middot; Minnesota</div>
+  </footer>
+  <script>
+    const photoInput = document.getElementById('design-photo');
+    photoInput.addEventListener('change', () => {
+      const photo = photoInput.files[0];
+      photoInput.setCustomValidity(photo && photo.size > 10000000 ? 'Please choose an image no larger than 10 MB.' : '');
+    });
+  </script>
+</body>
+</html>
