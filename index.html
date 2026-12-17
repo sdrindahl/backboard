@@ -143,25 +143,8 @@
     .order { padding: 80px 0 0; }
     .order .eyebrow { color: #a74b1e; }
     .order-intro { max-width: 650px; line-height: 1.7; }
-    .order-form { max-width: 800px; padding: 32px; border: 1px solid #cfc5b5; background: #fffaf2; }
-    .form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
-    .field { display: flex; flex-direction: column; gap: 7px; }
-    .field-wide { grid-column: 1 / -1; }
-    .field label { font-weight: bold; }
-    .field input, .field select, .field textarea {
-      width: 100%;
-      min-width: 0;
-      padding: 12px;
-      border: 1px solid #8a8174;
-      border-radius: 3px;
-      background: #fff;
-      color: #24221f;
-      font: inherit;
-    }
-    .field textarea { resize: vertical; }
-    .field small, .form-note { color: #575249; line-height: 1.5; }
-    .form-note { margin: 20px 0; font-size: .9rem; }
-    .order-form button { border-color: #22231f; background: #22231f; color: #fffaf0; cursor: pointer; font: inherit; font-weight: bold; }
+    .order .actions { margin-top: 24px; }
+    .order .button:not(.button-primary) { border-color: #22231f; color: #22231f; }
 
     .details {
       display: grid;
@@ -199,8 +182,6 @@
       .sizes { padding-top: 56px; }
       .size-grid { grid-template-columns: 1fr; }
       .order { padding-top: 56px; }
-      .order-form { padding: 24px; }
-      .form-grid { grid-template-columns: 1fr; }
       .contact-card { padding: 24px; }
     }
   </style>
@@ -273,54 +254,11 @@
     <section class="wrap order" id="order" aria-labelledby="order-heading">
       <p class="eyebrow">Make it yours</p>
       <h2 id="order-heading">Request a backboard.</h2>
-      <p class="order-intro">Tell Scott what you have in mind. He'll contact you to discuss your request. No payment is collected here.</p>
-      <form class="order-form" action="https://formsubmit.co/sdrindahl@gmail.com" method="post" enctype="multipart/form-data">
-        <input type="hidden" name="_subject" value="New backboard request">
-        <div class="form-grid">
-          <div class="field">
-            <label for="customer-name">Name</label>
-            <input id="customer-name" name="name" autocomplete="name" required>
-          </div>
-          <div class="field">
-            <label for="customer-phone">Phone number</label>
-            <input id="customer-phone" name="phone" type="tel" autocomplete="tel" required>
-          </div>
-          <div class="field">
-            <label for="customer-email">Email (optional)</label>
-            <input id="customer-email" name="email" type="email" autocomplete="email">
-          </div>
-          <div class="field">
-            <label for="contact-method">How should Scott contact you?</label>
-            <select id="contact-method" name="preferred_contact" required>
-              <option value="">Choose one</option>
-              <option value="Call">Call</option>
-              <option value="Text">Text</option>
-              <option value="Call or text">Call or text</option>
-            </select>
-          </div>
-          <div class="field field-wide">
-            <label for="backboard-size">Backboard size</label>
-            <select id="backboard-size" name="backboard_size" required>
-              <option value="">Choose a size</option>
-              <option value="1.5 x 20 x 32 inches - $199">1.5 &times; 20 &times; 32 inches &mdash; $199</option>
-              <option value="1.5 x 24 x 38.5 inches - $219">1.5 &times; 24 &times; 38.5 inches &mdash; $219</option>
-              <option value="Not sure">Not sure yet</option>
-            </select>
-          </div>
-          <div class="field field-wide">
-            <label for="design-details">What would you like on your backboard?</label>
-            <textarea id="design-details" name="design_details" rows="5" required></textarea>
-            <small>Tell Scott about your ideas, such as a name, colors, or design.</small>
-          </div>
-          <div class="field field-wide">
-            <label for="design-photo">Reference photo (optional)</label>
-            <input id="design-photo" name="attachment" type="file" accept="image/*" aria-describedby="photo-help">
-            <small id="photo-help">Choose one image up to 10 MB.</small>
-          </div>
-        </div>
-        <p class="form-note">Your request and photo are sent through FormSubmit and emailed to Scott. Please don't include sensitive information.</p>
-        <button class="button" type="submit">Send request</button>
-      </form>
+      <p class="order-intro">Call Scott or send an email to discuss sizes, design ideas, and your request. No payment is collected online.</p>
+      <div class="actions">
+        <a class="button button-primary" href="tel:+16514021684">Call Scott</a>
+        <a class="button" href="mailto:sdrindahl@gmail.com?subject=Indoor%20Backboard%20Request">Email Scott</a>
+      </div>
     </section>
 
     <section class="wrap details" id="contact">
@@ -349,12 +287,5 @@
   <footer>
     <div class="wrap">Custom Wood Indoor Backboards &middot; Minnesota</div>
   </footer>
-  <script>
-    const photoInput = document.getElementById('design-photo');
-    photoInput.addEventListener('change', () => {
-      const photo = photoInput.files[0];
-      photoInput.setCustomValidity(photo && photo.size > 10000000 ? 'Please choose an image no larger than 10 MB.' : '');
-    });
-  </script>
 </body>
 </html>
