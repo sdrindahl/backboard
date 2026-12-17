@@ -83,8 +83,10 @@
     }
     .details h2 { margin-bottom: .14in; font-size: 26pt; }
     .details p { margin: 0 0 .12in; font-size: 11pt; line-height: 1.45; }
-    .contact { font-size: 11pt; line-height: 1.65; }
-    .contact strong { display: inline-block; min-width: .62in; }
+    .contact { font-size: 10pt; line-height: 1.55; }
+    .contact-row { display: flex; gap: .1in; }
+    .contact-row strong { flex: 0 0 1.2in; }
+    .contact a { color: #8d3c19; font-weight: bold; text-decoration: none; }
     .qr-card {
       display: grid;
       grid-template-columns: 1.65in 1fr;
@@ -105,7 +107,7 @@
     <div class="hero-copy">
       <p class="brand">Custom Wood Indoor Backboards</p>
       <h1>Bring the game <em>indoors.</em></h1>
-      <p class="intro">Handmade wood basketball backboards, custom made by Scott and hand-delivered in Minnesota.</p>
+      <p class="intro">Handmade wood basketball backboards, custom made by Scott.</p>
     </div>
     <img src="photos/irish-web.jpg" alt="Rosemount Irish wood backboard with a red basketball hoop">
   </header>
@@ -131,9 +133,10 @@
       <h2>Have a spot for one?</h2>
       <p>Get in touch to talk about a custom design. No payment is collected online.</p>
       <div class="contact">
-        <div><strong>Call/text</strong>651-402-1684</div>
-        <div><strong>Email</strong>sdrindahl@gmail.com</div>
-        <div><strong>Delivery</strong>Minnesota</div>
+        <div class="contact-row"><strong>Scott Rindahl</strong><span><a href="tel:+16514021684">Call</a> · <a href="sms:+16514021684">Text</a> 651-402-1684</span></div>
+        <div class="contact-row"><strong>Mitch Bernstein</strong><span><a href="tel:+12186841043">Call</a> · <a href="sms:+12186841043">Text</a> 218-684-1043</span></div>
+        <div class="contact-row"><strong>Krista Bernstein</strong><span><a href="tel:+16514024815">Call</a> · <a href="sms:+16514024815">Text</a> 651-402-4815</span></div>
+        <div class="contact-row"><strong>Email</strong><span>sdrindahl@gmail.com</span></div>
       </div>
     </div>
     <div class="qr-card">
