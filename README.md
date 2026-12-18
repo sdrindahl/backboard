@@ -6,6 +6,9 @@ next to it so the Save contact button works.
 The `photos` folder contains the original product photos and smaller `-web.jpg`
 copies used by the site.
 
+The canonical URL and social-sharing image URLs in `index.html` point to the
+GitHub Pages site. Update them if the site moves to a different address.
+
 The website links to `backboard-flyer.pdf`. Its print layout is in `flyer.html`;
 the flyer includes the featured backboard, sizes and prices, contact details,
 and a QR code that opens the website.
