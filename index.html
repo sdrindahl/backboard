@@ -130,13 +130,14 @@
     .gallery .eyebrow { color: #a74b1e; }
     .gallery-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 20px;
     }
     .gallery figure { margin: 0; }
     .gallery img {
       display: block;
       width: 100%;
+      height: auto;
       aspect-ratio: 4 / 3;
       object-fit: contain;
       background: #e8dfd1;
@@ -249,6 +250,10 @@
         <figure>
           <img src="photos/wolf-web.jpg" alt="Wood backboard with a wolf design and red hoop" loading="lazy">
           <figcaption>Wolf design</figcaption>
+        </figure>
+        <figure>
+          <img src="photos/wnba-web.jpg" alt="Wood backboard with a WNBA design and red basketball hoop" width="1083" height="768" loading="lazy">
+          <figcaption>WNBA design</figcaption>
         </figure>
       </div>
     </section>
