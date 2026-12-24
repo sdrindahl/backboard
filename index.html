@@ -133,15 +133,26 @@
       grid-template-columns: repeat(2, 1fr);
       gap: 20px;
     }
-    .gallery figure { margin: 0; }
+    .gallery figure {
+      position: relative;
+      margin: 0;
+      aspect-ratio: 7 / 6;
+      overflow: hidden;
+      border: 1px solid #8c765f;
+      background: #fffaf2;
+    }
     .gallery img {
       display: block;
-      width: 100%;
+      position: absolute;
+      left: 50%;
       height: auto;
-      aspect-ratio: 4 / 3;
-      object-fit: contain;
-      background: #e8dfd1;
+      transform: translateX(-50%);
     }
+    /* Align the backboards while retaining the visible hoops and nets. */
+    .gallery-rebels img { width: 94.5%; top: 5.6%; }
+    .gallery-timberwolves img { width: 90.6%; top: 6.25%; }
+    .gallery-wolf img { width: 100%; top: 5.35%; }
+    .gallery-wnba img { width: 92.5%; top: 1.3%; }
     .sizes { margin-top: 72px; padding: 72px 0; background: #e8dfd1; }
     .sizes .eyebrow { color: #a74b1e; }
     .size-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
@@ -242,8 +253,8 @@
         </div>
 
         <div class="featured-photo">
-          <img src="photos/irish-game-room-ai-web.jpg" alt="Rosemount Irish wood backboard with a red basketball hoop in an AI-edited game room" width="1451" height="1084">
-          <p class="photo-caption">Featured backboard &middot; AI-edited image</p>
+          <img src="photos/irish-game-room-ai-web.jpg" alt="Rosemount Irish wood backboard with a red basketball hoop" width="1451" height="1084">
+          <p class="photo-caption">Featured backboard</p>
         </div>
       </div>
     </section>
@@ -251,18 +262,17 @@
     <section class="wrap gallery" id="gallery">
       <p class="eyebrow">Made by Scott</p>
       <h2>A few past backboards.</h2>
-      <p>These images are AI-edited; product details may differ from the originals.</p>
       <div class="gallery-grid">
-        <figure>
+        <figure class="gallery-rebels">
           <img src="photos/rebels-studio-ai-web.jpg" alt="Wood backboard with a United Rebels design" loading="lazy">
         </figure>
-        <figure>
+        <figure class="gallery-timberwolves">
           <img src="photos/timberwolves-studio-ai-web.jpg" alt="Wood backboard with a Minnesota Timberwolves design and red hoop" loading="lazy">
         </figure>
-        <figure>
+        <figure class="gallery-wolf">
           <img src="photos/wolf-studio-ai-web.jpg" alt="Wood backboard with a wolf design and red hoop" loading="lazy">
         </figure>
-        <figure>
+        <figure class="gallery-wnba">
           <img src="photos/wnba-front-ai-web.jpg" alt="Wood backboard with a WNBA design and basketball hoop" width="1490" height="1056" loading="lazy">
         </figure>
       </div>
@@ -286,7 +296,7 @@
         <figure class="size-guide">
           <svg viewBox="0 0 1800 1350" role="img" aria-labelledby="size-guide-title size-guide-desc">
             <title id="size-guide-title">Backboard width and height guide</title>
-            <desc id="size-guide-desc">An AI-edited front-view photo showing backboard widths of 32 and 38.5 inches and heights of 20 and 24 inches, excluding the hoop.</desc>
+            <desc id="size-guide-desc">A front-view image showing backboard widths of 32 and 38.5 inches and heights of 20 and 24 inches, excluding the hoop.</desc>
             <defs>
               <marker id="dimension-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
                 <path d="M 0 0 L 10 5 L 0 10 z" fill="#22231f"/>
@@ -304,7 +314,7 @@
               <text x="-620" y="85" transform="rotate(-90)">Height: 20 / 24 in</text>
             </g>
           </svg>
-          <figcaption>Measurements show the smaller size first, then the larger size. They are for the backboard only; the hoop extends beyond it. AI-edited photo shown as an example.</figcaption>
+          <figcaption>Measurements show the smaller size first, then the larger size. They are for the backboard only; the hoop extends beyond it. Image shown as an example.</figcaption>
         </figure>
         <div class="included-ball">
           <img src="photos/mini-basketball-web.jpg" alt="Orange 5-inch mini basketball" width="779" height="768" loading="lazy">
