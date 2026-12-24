@@ -142,7 +142,7 @@
       object-fit: contain;
       background: #e8dfd1;
     }
-    .sizes { padding: 72px 0 0; }
+    .sizes { margin-top: 72px; padding: 72px 0; background: #e8dfd1; }
     .sizes .eyebrow { color: #a74b1e; }
     .size-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
     .size-card { padding: 24px; border: 1px solid #cfc5b5; background: #fffaf2; }
@@ -209,7 +209,7 @@
       .featured-photo { max-width: 500px; }
       .gallery { padding-top: 56px; }
       .gallery-grid { grid-template-columns: 1fr; }
-      .sizes { padding-top: 56px; }
+      .sizes { margin-top: 56px; padding: 56px 0; }
       .size-grid { grid-template-columns: 1fr; }
       .mounting { padding-top: 56px; }
       .mounting-images { grid-template-columns: 1fr; }
@@ -268,46 +268,48 @@
       </div>
     </section>
 
-    <section class="wrap sizes" aria-labelledby="sizes-heading">
-      <p class="eyebrow">Sizes and pricing</p>
-      <h2 id="sizes-heading">Pick your backboard.</h2>
-      <div class="size-grid">
-        <div class="size-card">
-          <h3>32 inches wide &times; 20 inches high &times; 1.5 inches thick</h3>
-          <p>$199</p>
+    <section class="sizes" aria-labelledby="sizes-heading">
+      <div class="wrap">
+        <p class="eyebrow">Sizes and pricing</p>
+        <h2 id="sizes-heading">Pick your backboard.</h2>
+        <div class="size-grid">
+          <div class="size-card">
+            <h3>32 inches wide &times; 20 inches high &times; 1.5 inches thick</h3>
+            <p>$199</p>
+          </div>
+          <div class="size-card">
+            <span class="size-label">Most common size</span>
+            <h3>38.5 inches wide &times; 24 inches high &times; 1.5 inches thick</h3>
+            <p>$219</p>
+          </div>
         </div>
-        <div class="size-card">
-          <span class="size-label">Most common size</span>
-          <h3>38.5 inches wide &times; 24 inches high &times; 1.5 inches thick</h3>
-          <p>$219</p>
+        <figure class="size-guide">
+          <svg viewBox="0 0 1800 1350" role="img" aria-labelledby="size-guide-title size-guide-desc">
+            <title id="size-guide-title">Backboard width and height guide</title>
+            <desc id="size-guide-desc">An AI-edited front-view photo showing backboard widths of 32 and 38.5 inches and heights of 20 and 24 inches, excluding the hoop.</desc>
+            <defs>
+              <marker id="dimension-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+                <path d="M 0 0 L 10 5 L 0 10 z" fill="#22231f"/>
+              </marker>
+            </defs>
+            <rect width="1800" height="1350" fill="#fffaf2"/>
+            <image href="photos/irish-studio-ai-web.jpg" x="210" y="170" width="1440" height="1075.5"/>
+            <g stroke="#22231f" stroke-width="5" fill="none">
+              <path d="M 230 160 V 82 M 1635 160 V 82 M 195 182 H 108 M 195 1063 H 108"/>
+              <path d="M 230 105 H 1635" marker-start="url(#dimension-arrow)" marker-end="url(#dimension-arrow)"/>
+              <path d="M 130 182 V 1063" marker-start="url(#dimension-arrow)" marker-end="url(#dimension-arrow)"/>
+            </g>
+            <g fill="#22231f" font-family="Arial, sans-serif" font-size="68" font-weight="bold" text-anchor="middle">
+              <text x="925" y="75">Width: 32 / 38.5 in</text>
+              <text x="-620" y="85" transform="rotate(-90)">Height: 20 / 24 in</text>
+            </g>
+          </svg>
+          <figcaption>Measurements show the smaller size first, then the larger size. They are for the backboard only; the hoop extends beyond it. AI-edited photo shown as an example.</figcaption>
+        </figure>
+        <div class="included-ball">
+          <img src="photos/mini-basketball-web.jpg" alt="Orange 5-inch mini basketball" width="779" height="768" loading="lazy">
+          <p><strong>Included with either size:</strong><br>12.6-inch-diameter mini hoop and 5-inch Cipton Mini Silent Basketball.</p>
         </div>
-      </div>
-      <figure class="size-guide">
-        <svg viewBox="0 0 1800 1350" role="img" aria-labelledby="size-guide-title size-guide-desc">
-          <title id="size-guide-title">Backboard width and height guide</title>
-          <desc id="size-guide-desc">A front-view photo showing backboard widths of 32 and 38.5 inches and heights of 20 and 24 inches, excluding the hoop.</desc>
-          <defs>
-            <marker id="dimension-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
-              <path d="M 0 0 L 10 5 L 0 10 z" fill="#22231f"/>
-            </marker>
-          </defs>
-          <rect width="1800" height="1350" fill="#fffaf2"/>
-          <image href="photos/irish-web.jpg" x="210" y="170" width="1440" height="1075.5"/>
-          <g stroke="#22231f" stroke-width="5" fill="none">
-            <path d="M 223 160 V 82 M 1628 160 V 82 M 190 184 H 108 M 190 1056 H 108"/>
-            <path d="M 223 105 H 1628" marker-start="url(#dimension-arrow)" marker-end="url(#dimension-arrow)"/>
-            <path d="M 130 184 V 1056" marker-start="url(#dimension-arrow)" marker-end="url(#dimension-arrow)"/>
-          </g>
-          <g fill="#22231f" font-family="Arial, sans-serif" font-size="68" font-weight="bold" text-anchor="middle">
-            <text x="925" y="75">Width: 32 / 38.5 in</text>
-            <text x="-620" y="85" transform="rotate(-90)">Height: 20 / 24 in</text>
-          </g>
-        </svg>
-        <figcaption>Measurements show the smaller size first, then the larger size. They are for the backboard only; the hoop extends beyond it. Photo shown as an example.</figcaption>
-      </figure>
-      <div class="included-ball">
-        <img src="photos/mini-basketball-web.jpg" alt="Orange 5-inch mini basketball" width="779" height="768" loading="lazy">
-        <p><strong>Included with either size:</strong><br>12.6-inch-diameter mini hoop and 5-inch Cipton Mini Silent Basketball.</p>
       </div>
     </section>
 
