@@ -58,6 +58,14 @@
       font-weight: bold;
       white-space: nowrap;
     }
+    .nav-actions { display: flex; align-items: center; gap: 18px; }
+    .nav-email {
+      color: #f6c08e;
+      font-size: .82rem;
+      font-weight: bold;
+      text-decoration: none;
+      white-space: nowrap;
+    }
 
     .hero {
       background: #22231f;
@@ -96,6 +104,8 @@
       font-size: 1.1rem;
       line-height: 1.7;
     }
+    .hero-email { margin: -8px 0 0; color: #e2ddd3; font-size: .95rem; }
+    .hero-email a { color: #f6c08e; font-weight: bold; }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
     .button {
       display: inline-flex;
@@ -217,7 +227,8 @@
 
     @media (max-width: 700px) {
       .wrap { width: min(100% - 36px, 1120px); }
-      .nav { min-height: 76px; }
+      .nav { min-height: 76px; flex-wrap: wrap; padding: 14px 0; row-gap: 6px; }
+      .nav-actions { width: 100%; justify-content: flex-end; flex-wrap: wrap; gap: 8px 16px; }
       .hero-inner, .details { grid-template-columns: 1fr; gap: 32px; }
       .hero-inner { padding: 48px 0 56px; }
       .details { padding: 56px 0; }
@@ -237,7 +248,10 @@
   <header>
     <nav class="wrap nav" aria-label="Main navigation">
       <a class="brand" href="#top">Custom Wood<br>Indoor Backboards</a>
-      <a class="nav-link" href="#contact">Get in touch &rarr;</a>
+      <div class="nav-actions">
+        <a class="nav-email" href="mailto:custombackboards@gmail.com">custombackboards@gmail.com</a>
+        <a class="nav-link" href="#contact">Get in touch &rarr;</a>
+      </div>
     </nav>
   </header>
 
@@ -248,6 +262,7 @@
           <p class="eyebrow">Made in Minnesota</p>
           <h1>Bring the game <em>home.</em></h1>
           <p class="intro">Handcrafted by Scott in Minnesota, these custom wood mini basketball backboards bring the game to your favorite space. Each includes a mini hoop and a 5-inch Cipton Mini Silent Basketball.</p>
+          <p class="hero-email">Email: <a href="mailto:custombackboards@gmail.com">custombackboards@gmail.com</a></p>
           <div class="actions">
             <a class="button button-primary" href="#order">Request a backboard</a>
             <a class="button" href="#gallery">See past backboards</a>
@@ -389,6 +404,7 @@
         <a class="button" href="sms:+16514021684">Text</a>
         <a class="button" href="mailto:custombackboards@gmail.com?subject=Custom%20Backboard%20Inquiry&amp;body=Hi%20Scott%2C%0A%0AMy%20contact%20information%3A%0AName%3A%0AEmail%3A%0APhone%3A%0A%0APreferred%20size%20%2832%20x%2020%20in.%20or%2038.5%20x%2024%20in.%29%3A%0ADesign%20or%20logo%3A%0AText%20to%20include%3A%0A%0AAttach%20logo%20%2F%20image%20photo%20if%20available.">Email</a>
       </div>
+      <p class="order-intro">Email: <a href="mailto:custombackboards@gmail.com">custombackboards@gmail.com</a></p>
     </section>
 
     <section class="wrap details" id="contact">
